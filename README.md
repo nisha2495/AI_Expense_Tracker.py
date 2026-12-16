@@ -43,5 +43,3 @@ Purpose
 This project helps users track their money, manage expenses, and understand their spending habits.
 
 Developed with Python ❤️
-
-Bas isay copy karke GitHub ki README.md file mein paste kar do. 😊
